@@ -16,7 +16,7 @@ def T(t, y=0.17, tam=0.085, x=0.5, cor="#3b2a1a"):
 
 
 B = [
- [("v1_c72", 1, "in", None, []), ("n01", 1, "right", "A dark bedroom at night with a clock on the nightstand showing late night, moonlight through the window" + PN, [])],
+ [("w01", 1, "in", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sleeping peacefully in bed at night, soft blue moonlight" + PN, []), ("n01", 1, "right", "A dark bedroom at night with a clock on the nightstand showing late night, moonlight through the window" + PN, [])],
  [("n02", 1, "in", "A small bowl of cottage cheese on a nightstand next to a warm bedside lamp" + PN, []), ("v1_c37", 1, "right", None, [])],
  [("n03", 4, "in", "Moody top view of a bowl of cottage cheese on a dark wooden nightstand, a pair of reading glasses and a small clock beside it, empty space on the left" + PN,
    [T("Cottage cheese before bed", y=0.5, tam=0.09, x=0.35, cor="#ffffff")]),
@@ -30,9 +30,9 @@ B = [
  [("v1_c71", 1, "in", None, [])],
  [("v1_c68", 1, "in", None, [T("48 men · age 72 · 40 g before sleep", tam=0.075)])],
  [("v1_c32", 1, "left", None, []), ("n07", 1, "in", X + "glowing amino acid particles reaching a thigh muscle at night, a crescent moon shape in the background", [])],
- [("n08", 1, "in", "An older man doing slow sit-to-stand exercises from a dining chair in the evening, warm lamp light" + PN, [])],
+ [("w02", 1, "in", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater doing slow sit-to-stand exercises from a dining chair in the evening, warm lamp light" + PN, [])],
  [("n09", 1, "in", N + "two vertical bars side by side, the second one about a third taller, with a small chair drawn next to the taller bar", [T("protein + evening exercise ≈ +30%", tam=0.075)])],
- [("n10", 1, "in", "An older woman doing gentle leg raises while holding the back of a chair in her living room" + P, []), ("v1_c36", 1, "right", None, [])],
+ [("n10", 1, "in", "An older woman doing gentle leg raises while holding the back of a chair in her living room" + P, []), ("w03", 1, "right", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater standing up from a dining chair in a bright living room, focused and steady" + P, [])],
  [("n11", 1, "in", "A bowl of cottage cheese with a spoon on a wooden table in the evening, soft lamp light" + PN, [])],
  [("v1_c38", 1, "in", None, [T("1 cup ≈ 24 g  +  milk ≈ 8 g  =  ≈ 32 g", tam=0.07)]), ("v2_d37", 1, "right", None, [])],
  [("n12", 1, "in", "A bowl of cottage cheese, a cup of plain Greek yogurt and a glass of milk side by side on a table at night" + PN, [])],
@@ -52,12 +52,12 @@ B = [
  [("n25", 1, "in", "A small glass bowl of smooth chocolate pudding made from blended cottage cheese and cocoa, with a spoon" + P, [])],
  [("v1_c74", 1, "in", None, []), ("v1_c75", 1, "right", None, [T("≈ 700 mg sodium per cup", tam=0.08)])],
  [("v1_c78", 1, "in", None, [])],
- [("n26", 1, "in", "An older man sitting up in bed at night with a hand on his chest, mild discomfort, soft lamp light" + PN, [])],
+ [("w04", 1, "in", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sitting up in bed at night with a hand on her chest, mild discomfort, soft lamp light" + PN, [])],
  [("n27", 1, "in", "A wall calendar in a kitchen with four weeks marked with small check marks, no readable text" + P, [])],
- [("v2_d10", 1, "in", None, []), ("v2_d11", 1, "right", None, []), ("v2_d14", 1, "in", None, [])],
+ [("v2_d10", 1, "in", None, []), ("w05", 1, "right", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sitting in the middle of a sturdy chair against a wall, feet flat on the floor, arms crossed over her chest" + P, []), ("v2_d14", 1, "in", None, [])],
  [("n28", 1, "in", N + "a small upward curve from a little chair on the left to a strong standing figure on the right", [T("week 1  ·  week 4", tam=0.1)])],
  [("n29", 2, "in", N + "a crescent moon, a muscle and a small bowl drawn in a row", []), ("v1_c13", 1, "out", None, []), ("v1_c54", 1, "in", None, []),
-  ("n30", 1, "right", "An older man getting out of bed in the morning with energy, sunlight through the window" + P, [])],
+  ("w06", 1, "right", "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater getting out of bed in the morning with energy and a smile, sunlight through the window" + P, [])],
  [("v1_c81", 1, "in", None, [])],
  [("v1_c09", 1, "in", None, [T("=", x=0.415, y=0.5, tam=0.16), T("1 cup ≈ 24 g", x=0.24, y=0.66, tam=0.075), T("4 eggs ≈ 25 g", x=0.66, y=0.66, tam=0.075), T("protein", y=0.2, tam=0.10, cor="#7a4a22")])],
 ]

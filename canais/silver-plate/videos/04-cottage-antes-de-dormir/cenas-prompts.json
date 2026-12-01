@@ -1,5 +1,10 @@
 [
  {
+  "id": "w01",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sleeping peacefully in bed at night, soft blue moonlight, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "ratio": "16:9"
+ },
+ {
   "id": "n01",
   "prompt": "A dark bedroom at night with a clock on the nightstand showing late night, moonlight through the window, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
@@ -35,8 +40,8 @@
   "ratio": "16:9"
  },
  {
-  "id": "n08",
-  "prompt": "An older man doing slow sit-to-stand exercises from a dining chair in the evening, warm lamp light, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "id": "w02",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater doing slow sit-to-stand exercises from a dining chair in the evening, warm lamp light, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
  },
  {
@@ -47,6 +52,11 @@
  {
   "id": "n10",
   "prompt": "An older woman doing gentle leg raises while holding the back of a chair in her living room, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "ratio": "16:9"
+ },
+ {
+  "id": "w03",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater standing up from a dining chair in a bright living room, focused and steady, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
  },
  {
@@ -125,13 +135,18 @@
   "ratio": "16:9"
  },
  {
-  "id": "n26",
-  "prompt": "An older man sitting up in bed at night with a hand on his chest, mild discomfort, soft lamp light, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "id": "w04",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sitting up in bed at night with a hand on her chest, mild discomfort, soft lamp light, cinematic photo, cozy warm lamp light at night, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
  },
  {
   "id": "n27",
   "prompt": "A wall calendar in a kitchen with four weeks marked with small check marks, no readable text, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "ratio": "16:9"
+ },
+ {
+  "id": "w05",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater sitting in the middle of a sturdy chair against a wall, feet flat on the floor, arms crossed over her chest, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
  },
  {
@@ -145,8 +160,8 @@
   "ratio": "16:9"
  },
  {
-  "id": "n30",
-  "prompt": "An older man getting out of bed in the morning with energy, sunlight through the window, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
+  "id": "w06",
+  "prompt": "A 70-year-old woman with shoulder-length silver hair wearing a soft gray sweater getting out of bed in the morning with energy and a smile, sunlight through the window, cinematic photo, warm natural light, shallow depth of field, realistic, 35mm film look, no text, no logos, no labels",
   "ratio": "16:9"
  }
 ]
