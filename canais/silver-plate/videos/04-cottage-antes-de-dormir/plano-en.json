@@ -1,0 +1,743 @@
+[
+ {
+  "id": "v1_c72",
+  "img": "midia/img/v1_c72.webp",
+  "ini": 0.0,
+  "fim": 7.54,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n01",
+  "img": "midia/img/n01.webp",
+  "ini": 7.54,
+  "fim": 15.09,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n02",
+  "img": "midia/img/n02.webp",
+  "ini": 15.09,
+  "fim": 24.6,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c37",
+  "img": "midia/img/v1_c37.webp",
+  "ini": 24.6,
+  "fim": 34.11,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n03",
+  "img": "midia/img/n03.webp",
+  "ini": 34.11,
+  "fim": 39.55,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "Cottage cheese before bed",
+    "x": 0.35,
+    "y": 0.5,
+    "tam": 0.09,
+    "cor": "#ffffff"
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "img": "midia/img/n04.webp",
+  "ini": 39.55,
+  "fim": 47.72,
+  "mov": "right",
+  "textos": [
+   {
+    "t": "Sources in the description",
+    "x": 0.5,
+    "y": 0.15,
+    "tam": 0.08,
+    "cor": "#ffffff"
+   }
+  ]
+ },
+ {
+  "id": "v1_c69",
+  "img": "midia/img/v1_c69.webp",
+  "ini": 47.72,
+  "fim": 54.62,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c69_1",
+  "img": "midia/img/v1_c69.webp",
+  "ini": 54.62,
+  "fim": 61.53,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n05",
+  "img": "midia/img/n05.webp",
+  "ini": 61.53,
+  "fim": 69.16,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "the longest fast of the day",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.085,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n05_1",
+  "img": "midia/img/n05.webp",
+  "ini": 69.16,
+  "fim": 76.79,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c33",
+  "img": "midia/img/v1_c33.webp",
+  "ini": 76.79,
+  "fim": 84.77,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c26",
+  "img": "midia/img/v1_c26.webp",
+  "ini": 84.77,
+  "fim": 92.75,
+  "mov": "out",
+  "textos": []
+ },
+ {
+  "id": "v1_c21",
+  "img": "midia/img/v1_c21.webp",
+  "ini": 92.75,
+  "fim": 98.46,
+  "mov": "out",
+  "textos": [
+   {
+    "t": "1.0–1.2 g protein per kg / day",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.08,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "v1_c21_1",
+  "img": "midia/img/v1_c21.webp",
+  "ini": 98.46,
+  "fim": 104.16,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c21_2",
+  "img": "midia/img/v1_c21.webp",
+  "ini": 104.16,
+  "fim": 109.87,
+  "mov": "out",
+  "textos": [
+   {
+    "t": "1.0–1.2 g protein per kg / day",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.08,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "img": "midia/img/n06.webp",
+  "ini": 109.87,
+  "fim": 115.07,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "25–30 g per meal + a 4th meal at night",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.07,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n06_1",
+  "img": "midia/img/n06.webp",
+  "ini": 115.07,
+  "fim": 120.27,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c25",
+  "img": "midia/img/v1_c25.webp",
+  "ini": 120.27,
+  "fim": 125.47,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "v1_c25_1",
+  "img": "midia/img/v1_c25.webp",
+  "ini": 125.47,
+  "fim": 130.67,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c71",
+  "img": "midia/img/v1_c71.webp",
+  "ini": 130.67,
+  "fim": 137.05,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c68",
+  "img": "midia/img/v1_c68.webp",
+  "ini": 137.05,
+  "fim": 143.6,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "48 men · age 72 · 40 g before sleep",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.075,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "v1_c68_1",
+  "img": "midia/img/v1_c68.webp",
+  "ini": 143.6,
+  "fim": 150.15,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c32",
+  "img": "midia/img/v1_c32.webp",
+  "ini": 150.15,
+  "fim": 157.38,
+  "mov": "left",
+  "textos": []
+ },
+ {
+  "id": "n07",
+  "img": "midia/img/n07.webp",
+  "ini": 157.38,
+  "fim": 164.62,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n08",
+  "img": "midia/img/n08.webp",
+  "ini": 164.62,
+  "fim": 170.69,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n08_1",
+  "img": "midia/img/n08.webp",
+  "ini": 170.69,
+  "fim": 176.77,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n09",
+  "img": "midia/img/n09.webp",
+  "ini": 176.77,
+  "fim": 183.33,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "protein + evening exercise ≈ +30%",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.075,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n09_1",
+  "img": "midia/img/n09.webp",
+  "ini": 183.33,
+  "fim": 189.89,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n10",
+  "img": "midia/img/n10.webp",
+  "ini": 189.89,
+  "fim": 195.98,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c36",
+  "img": "midia/img/v1_c36.webp",
+  "ini": 195.98,
+  "fim": 202.07,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n11",
+  "img": "midia/img/n11.webp",
+  "ini": 202.07,
+  "fim": 208.33,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n11_1",
+  "img": "midia/img/n11.webp",
+  "ini": 208.33,
+  "fim": 214.59,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c38",
+  "img": "midia/img/v1_c38.webp",
+  "ini": 214.59,
+  "fim": 221.52,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "1 cup ≈ 24 g  +  milk ≈ 8 g  =  ≈ 32 g",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.07,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "v2_d37",
+  "img": "midia/img/v2_d37.webp",
+  "ini": 221.52,
+  "fim": 228.45,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n12",
+  "img": "midia/img/n12.webp",
+  "ini": 228.45,
+  "fim": 236.79,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n13",
+  "img": "midia/img/n13.webp",
+  "ini": 236.79,
+  "fim": 246.46,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "24 g  ·  17–20 g  ·  8 g",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.09,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "v2_d33",
+  "img": "midia/img/v2_d33.webp",
+  "ini": 246.46,
+  "fim": 256.13,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n14",
+  "img": "midia/img/n14.webp",
+  "ini": 256.13,
+  "fim": 261.09,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n14_1",
+  "img": "midia/img/n14.webp",
+  "ini": 261.09,
+  "fim": 266.05,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n15",
+  "img": "midia/img/n15.webp",
+  "ini": 266.05,
+  "fim": 272.96,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "10 young women · no change in metabolism",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.07,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n15_1",
+  "img": "midia/img/n15.webp",
+  "ini": 272.96,
+  "fim": 279.87,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c73",
+  "img": "midia/img/v1_c73.webp",
+  "ini": 279.87,
+  "fim": 285.37,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c73_1",
+  "img": "midia/img/v1_c73.webp",
+  "ini": 285.37,
+  "fim": 290.87,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n16",
+  "img": "midia/img/n16.webp",
+  "ini": 290.87,
+  "fim": 296.9,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n16_1",
+  "img": "midia/img/n16.webp",
+  "ini": 296.9,
+  "fim": 302.92,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n16_2",
+  "img": "midia/img/n16.webp",
+  "ini": 302.92,
+  "fim": 308.95,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n17",
+  "img": "midia/img/n17.webp",
+  "ini": 308.95,
+  "fim": 318.47,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n18",
+  "img": "midia/img/n18.webp",
+  "ini": 318.47,
+  "fim": 322.27,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "3 simple steps",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.1,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n19",
+  "img": "midia/img/n19.webp",
+  "ini": 322.27,
+  "fim": 329.11,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n20",
+  "img": "midia/img/n20.webp",
+  "ini": 329.11,
+  "fim": 335.05,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n21",
+  "img": "midia/img/n21.webp",
+  "ini": 335.05,
+  "fim": 342.21,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "n22",
+  "img": "midia/img/n22.webp",
+  "ini": 342.21,
+  "fim": 351.01,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n23",
+  "img": "midia/img/n23.webp",
+  "ini": 351.01,
+  "fim": 355.33,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n24",
+  "img": "midia/img/n24.webp",
+  "ini": 355.33,
+  "fim": 361.13,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n25",
+  "img": "midia/img/n25.webp",
+  "ini": 361.13,
+  "fim": 366.5,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n25_1",
+  "img": "midia/img/n25.webp",
+  "ini": 366.5,
+  "fim": 371.87,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "v1_c74",
+  "img": "midia/img/v1_c74.webp",
+  "ini": 371.87,
+  "fim": 377.12,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c75",
+  "img": "midia/img/v1_c75.webp",
+  "ini": 377.12,
+  "fim": 382.37,
+  "mov": "right",
+  "textos": [
+   {
+    "t": "≈ 700 mg sodium per cup",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.08,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "v1_c78",
+  "img": "midia/img/v1_c78.webp",
+  "ini": 382.37,
+  "fim": 387.81,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c78_1",
+  "img": "midia/img/v1_c78.webp",
+  "ini": 387.81,
+  "fim": 393.25,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n26",
+  "img": "midia/img/n26.webp",
+  "ini": 393.25,
+  "fim": 402.95,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n27",
+  "img": "midia/img/n27.webp",
+  "ini": 402.95,
+  "fim": 406.47,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v2_d10",
+  "img": "midia/img/v2_d10.webp",
+  "ini": 406.47,
+  "fim": 414.34,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v2_d11",
+  "img": "midia/img/v2_d11.webp",
+  "ini": 414.34,
+  "fim": 422.22,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "v2_d14",
+  "img": "midia/img/v2_d14.webp",
+  "ini": 422.22,
+  "fim": 430.09,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n28",
+  "img": "midia/img/n28.webp",
+  "ini": 430.09,
+  "fim": 437.61,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "week 1  ·  week 4",
+    "x": 0.5,
+    "y": 0.17,
+    "tam": 0.1,
+    "cor": "#3b2a1a"
+   }
+  ]
+ },
+ {
+  "id": "n28_1",
+  "img": "midia/img/n28.webp",
+  "ini": 437.61,
+  "fim": 445.13,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n29",
+  "img": "midia/img/n29.webp",
+  "ini": 445.13,
+  "fim": 450.86,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n29_1",
+  "img": "midia/img/n29.webp",
+  "ini": 450.86,
+  "fim": 456.6,
+  "mov": "close",
+  "textos": []
+ },
+ {
+  "id": "n29_2",
+  "img": "midia/img/n29.webp",
+  "ini": 456.6,
+  "fim": 462.33,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c13",
+  "img": "midia/img/v1_c13.webp",
+  "ini": 462.33,
+  "fim": 470.93,
+  "mov": "out",
+  "textos": []
+ },
+ {
+  "id": "v1_c54",
+  "img": "midia/img/v1_c54.webp",
+  "ini": 470.93,
+  "fim": 479.53,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "n30",
+  "img": "midia/img/n30.webp",
+  "ini": 479.53,
+  "fim": 488.13,
+  "mov": "right",
+  "textos": []
+ },
+ {
+  "id": "v1_c81",
+  "img": "midia/img/v1_c81.webp",
+  "ini": 488.13,
+  "fim": 493.41,
+  "mov": "in",
+  "textos": []
+ },
+ {
+  "id": "v1_c09",
+  "img": "midia/img/v1_c09.webp",
+  "ini": 493.41,
+  "fim": 500.42,
+  "mov": "in",
+  "textos": [
+   {
+    "t": "=",
+    "x": 0.415,
+    "y": 0.5,
+    "tam": 0.16,
+    "cor": "#3b2a1a"
+   },
+   {
+    "t": "1 cup ≈ 24 g",
+    "x": 0.24,
+    "y": 0.66,
+    "tam": 0.075,
+    "cor": "#3b2a1a"
+   },
+   {
+    "t": "4 eggs ≈ 25 g",
+    "x": 0.66,
+    "y": 0.66,
+    "tam": 0.075,
+    "cor": "#3b2a1a"
+   },
+   {
+    "t": "protein",
+    "x": 0.5,
+    "y": 0.2,
+    "tam": 0.1,
+    "cor": "#7a4a22"
+   }
+  ]
+ }
+]
