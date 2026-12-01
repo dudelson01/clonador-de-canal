@@ -1,0 +1,6 @@
+{"fundo": "b_escuro.webp", "escurecer": {"lado": "esq", "forca": 80},
+ "textos": [
+  {"t": "1 BOWL =", "x": 40, "y": 40, "larg": 560, "alt": 200, "cor": "amarelo", "contorno": 12},
+  {"t": "4 EGGS", "x": 44, "y": 290, "larg": 500, "alt": 190, "cor": "branco", "faixa": true},
+  {"t": "OF PROTEIN", "x": 44, "y": 548, "larg": 440, "alt": 110, "cor": "branco"}],
+ "seta": {"de": [560, 120], "para": [760, 250], "curva": [700, 90]}}

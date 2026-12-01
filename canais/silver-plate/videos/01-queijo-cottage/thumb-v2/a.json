@@ -1,0 +1,56 @@
+{
+ "fundo": "a_mulher.webp",
+ "escurecer": {
+  "lado": "esq",
+  "forca": 150
+ },
+ "textos": [
+  {
+   "t": "WEAK LEGS?",
+   "x": 40,
+   "y": 34,
+   "larg": 640,
+   "alt": 210,
+   "cor": "amarelo",
+   "contorno": 12
+  },
+  {
+   "t": "AFTER 60",
+   "x": 44,
+   "y": 262,
+   "larg": 400,
+   "alt": 110,
+   "cor": "branco"
+  },
+  {
+   "t": "EAT THIS",
+   "x": 44,
+   "y": 412,
+   "larg": 360,
+   "alt": 120,
+   "cor": "branco",
+   "faixa": true
+  }
+ ],
+ "circulo": {
+  "img": "tigela.webp",
+  "cx": 500,
+  "cy": 585,
+  "r": 118,
+  "foco": 0.3
+ },
+ "seta": {
+  "de": [
+   400,
+   470
+  ],
+  "para": [
+   400,
+   560
+  ],
+  "curva": [
+   440,
+   500
+  ]
+ }
+}

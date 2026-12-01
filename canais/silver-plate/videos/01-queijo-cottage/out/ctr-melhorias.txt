@@ -1,0 +1,20 @@
+VÍDEO 1 — MELHORIA DE CTR (dados de 01/12/2026: 1,2 mil impressões · CTR 3,4% · 69 views · busca "breakfast food" = 100%)
+
+=== TÍTULO NOVO (recomendado) ===
+Weak Legs After 60? This Cheap Breakfast Food Has the Protein of 4 Eggs
+(mantém "breakfast food", a única busca que trouxe gente, e acrescenta a dor: "weak legs")
+
+Alternativas:
+- Over 60? Eat This Breakfast Food Every Day for Stronger Legs (Protein of 4 Eggs)
+- The Cheap Breakfast Food Seniors Should Eat for Stronger Legs (Protein of 4 Eggs)
+
+=== THUMBNAILS PARA "TESTAR E COMPARAR" (YouTube Studio → Conteúdo → vídeo → Miniatura → Testar e comparar) ===
+A) thumb-v2-a.jpg  "WEAK LEGS? / AFTER 60 / EAT THIS"  — dor + rosto de mulher 70+ (o público que o YouTube está achando)
+B) thumb-v2-b.jpg  "1 BOWL = / 4 EGGS / OF PROTEIN"    — comparação de alto contraste, fundo escuro
+C) thumb-v2-c.jpg  "EAT THIS / AFTER 60 / STRONG LEGS" — curiosidade + coxa 3D (estilo do canal)
+
+Como testar:
+1. Troque o título para o recomendado.
+2. Suba as 3 thumbs no "Testar e comparar". Não mude o título durante o teste (senão não dá para saber o que funcionou).
+3. Deixe rodar até o YouTube declarar a vencedora (pode levar alguns dias com pouco tráfego).
+4. A vencedora vira o padrão das próximas thumbs.

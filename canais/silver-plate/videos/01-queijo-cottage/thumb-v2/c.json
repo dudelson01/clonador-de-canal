@@ -1,0 +1,7 @@
+{"fundo": "c_claro.webp", "escurecer": {"lado": "esq", "forca": 130},
+ "textos": [
+  {"t": "EAT THIS", "x": 40, "y": 36, "larg": 600, "alt": 200, "cor": "amarelo", "contorno": 12},
+  {"t": "AFTER 60", "x": 44, "y": 270, "larg": 430, "alt": 120, "cor": "branco"},
+  {"t": "STRONG LEGS", "x": 44, "y": 440, "larg": 560, "alt": 150, "cor": "branco", "faixa": true}],
+ "circulo": {"img": "coxa3d.webp", "cx": 1110, "cy": 170, "r": 138},
+ "seta": {"de": [990, 260], "para": [1000, 420], "curva": [930, 340]}}
