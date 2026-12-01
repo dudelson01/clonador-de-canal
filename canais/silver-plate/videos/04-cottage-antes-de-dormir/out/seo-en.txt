@@ -2,12 +2,12 @@ VIDEO 04 (2º vídeo do canal em inglês) — Silver Plate Nutrition — SEO REF
 Palavras-chave herdadas do vídeo com melhor desempenho (vídeo 1, queijo cottage): cottage cheese · after 60 / over 60 · protein · muscle loss · 4 eggs · cheap · breakfast
 Palavras-chave novas (pesquisa no YouTube, nov/2026): before bed · at night · overnight · muscles · sarcopenia · what happens
 
-=== TITLE ===
-Cottage Cheese Before Bed After 60: What It Really Does to Your Muscles Overnight
+=== TITLE (versão mais chamativa, 01/12/2026) ===
+Weak Legs After 60? Eat Cottage Cheese Before Bed to Protect Your Muscles While You Sleep
 
-A/B alternatives:
-- Over 60? Eat Cottage Cheese Before Bed and This Happens to Your Muscles
-- Cottage Cheese at Night After 60: The Cheap Protein Trick to Fight Muscle Loss
+Alternatives:
+- Over 60? Eat This Before Bed to Protect Your Leg Muscles While You Sleep   (esconde o alimento: mais curiosidade, menos busca)
+- Cottage Cheese Before Bed After 60: What It Really Does to Your Muscles Overnight   (título original, mais "de busca")
 
 === DESCRIPTION ===
 Should you eat cottage cheese before bed after 60? Here's what cottage cheese really does to your muscles overnight, what the studies show (and what they don't), and how to do it the right way to help fight muscle loss.
@@ -81,5 +81,8 @@ Try the 4-week test: do the 30-second chair stand today, eat a cup of cottage ch
 • Cards: at ~0:30 ("In my last video…") card to video 1
 • IMPORTANT: also edit video 1's end screen to point to this video, so viewers of your best video come here next.
 
-=== THUMBNAIL ===
-out/thumb-en.jpg (pronta): "COTTAGE CHEESE / BEFORE BED AFTER 60 / MUSCLES OVERNIGHT" + selo "1 CUP" + círculo 3D da coxa
+=== THUMBNAIL — 3 versões para "Testar e comparar" ===
+A) thumb-v2-a.jpg  "WEAK LEGS? / EAT THIS / BEFORE BED"           — dor + mulher 70+ na beira da cama
+B) thumb-v2-b.jpg  "8 HOURS / WITHOUT PROTEIN? / EAT THIS AT NIGHT" — curiosidade sobre o jejum da noite + tigela com lua
+C) thumb-v2-c.jpg  "WHILE YOU SLEEP / AFTER 60 / STRONGER LEGS"     — promessa + coxa 3D
+(thumb-en.jpg antiga fica como reserva)

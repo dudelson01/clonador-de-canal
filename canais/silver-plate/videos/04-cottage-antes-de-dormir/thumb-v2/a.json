@@ -1,0 +1,56 @@
+{
+ "fundo": "a_cama.webp",
+ "escurecer": {
+  "lado": "esq",
+  "forca": 140
+ },
+ "textos": [
+  {
+   "t": "WEAK LEGS?",
+   "x": 40,
+   "y": 34,
+   "larg": 600,
+   "alt": 200,
+   "cor": "amarelo",
+   "contorno": 12
+  },
+  {
+   "t": "EAT THIS",
+   "x": 44,
+   "y": 258,
+   "larg": 380,
+   "alt": 120,
+   "cor": "branco"
+  },
+  {
+   "t": "BEFORE BED",
+   "x": 44,
+   "y": 410,
+   "larg": 430,
+   "alt": 125,
+   "cor": "branco",
+   "faixa": true
+  }
+ ],
+ "circulo": {
+  "img": "b_lua.webp",
+  "cx": 585,
+  "cy": 585,
+  "r": 118,
+  "foco": 0.92
+ },
+ "seta": {
+  "de": [
+   440,
+   300
+  ],
+  "para": [
+   560,
+   460
+  ],
+  "curva": [
+   560,
+   330
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{"fundo": "c_noite.webp", "escurecer": {"lado": "esq", "forca": 120},
+ "textos": [
+  {"t": "WHILE YOU SLEEP", "x": 40, "y": 40, "larg": 640, "alt": 170, "cor": "amarelo", "contorno": 12},
+  {"t": "AFTER 60", "x": 44, "y": 240, "larg": 360, "alt": 110, "cor": "branco"},
+  {"t": "STRONGER LEGS", "x": 44, "y": 400, "larg": 560, "alt": 140, "cor": "branco", "faixa": true}],
+ "circulo": {"img": "coxa3d.webp", "cx": 1110, "cy": 170, "r": 138},
+ "seta": {"de": [1000, 270], "para": [1000, 420], "curva": [930, 340]}}

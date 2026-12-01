@@ -1,0 +1,6 @@
+{"fundo": "b_lua.webp", "escurecer": {"lado": "esq", "forca": 60},
+ "textos": [
+  {"t": "8 HOURS", "x": 40, "y": 36, "larg": 560, "alt": 200, "cor": "amarelo", "contorno": 12},
+  {"t": "WITHOUT PROTEIN?", "x": 44, "y": 272, "larg": 600, "alt": 110, "cor": "branco"},
+  {"t": "EAT THIS AT NIGHT", "x": 44, "y": 432, "larg": 560, "alt": 120, "cor": "branco", "faixa": true}],
+ "seta": {"de": [640, 470], "para": [870, 560], "curva": [760, 430]}}
