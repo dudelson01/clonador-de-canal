@@ -1,0 +1,5 @@
+thumbs/*.jpg
+!thumbs/grade_*.jpg
+*.mp4
+*.webm
+*.mkv
