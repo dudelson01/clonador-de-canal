@@ -1,6 +1,6 @@
 # Canal de geo-história (nome a definir) — clonado de: Okeanos History
 
-> Status 06/12/2026: DNA **provisório**. Título, thumb, tema, formato, descrição e fontes vêm de dados medidos (37 vídeos). Roteiro, voz e edição estão marcados **[A MEDIR]**: o YouTube bloqueou o download dos vídeos a partir da nuvem; medir assim que liberar (vídeos C2Ec4q3KZRw, VnYyJ4HAcHc, iL7rlPuhvNU).
+> Status 06/12/2026 (11h30 UTC): título, thumb, tema, formato e **roteiro medidos** (roteiro pela legenda completa do maior outlier, Guantanamo, em `referencia/transcricoes/`). **Edição e timbre da voz ainda [A MEDIR]**: o YouTube voltou a bloquear o download dos vídeos a partir da nuvem.
 
 ## Nicho e público
 - **Nicho:** história. **Subnicho:** geopolítica contrafactual: "por que X nunca aconteceu" (anexações, fronteiras, guerras que não vieram, bombas que não caíram).
@@ -12,24 +12,42 @@
 - **Duração-alvo: 25 a 30 min** (a referência faz 29 min em todos os vídeos).
 - Frequência da referência: quase 1 por dia. **Nosso alvo inicial: 3 por semana**, com mais pesquisa por vídeo (mais qualidade, menos risco de "conteúdo em massa").
 
-## Molde de roteiro (tirado das descrições; tempos [A MEDIR] na transcrição)
+## Molde de roteiro (medido no vídeo de Guantanamo, 739 mil views: 4.921 palavras em 27,4 min)
 ```
-[GANCHO 0-30s]  Fato numérico concreto + a pergunta.
-                "The US took half of Mexico and had a million men under arms in 1865. So why did Canada, next door, never join?"
-[A RESPOSTA POPULAR 30s-1min30]  "Most people assume..." a explicação de livro escolar.
-[A VIRADA]      "But..." 2-3 fatos que desmontam a versão popular (invasões que quase deram certo, petições, tratados).
-                Promessa: "the border came much closer to vanishing than most of us learned".
-[CRONOLOGIA 1min30-25min]  Documentário em ordem de tempo, em 5-7 atos, cada um com nomes, datas, números e
-                a decisão de uma pessoa (o líder do retrato da thumb). Pontes: "but that was not the end of it".
-[CUSTO HUMANO]  Um bloco sobre as vítimas de todos os lados (sem tomar partido).
-[FECHAMENTO]    Resposta final em 3-4 fatores ("the real reason was not X, it was A, B and C").
-[CTA + PERGUNTA] "Subscribe for history that looks past the popular explanation..." + pergunta de opinião
-                ("Was Paasikivi right to...?").
+[GANCHO 0:00-0:24]   Cena datada e concreta + paradoxo + a pergunta do título.
+                     "In February 1964, Fidel Castro cut off the water to Guantanamo Bay... Castro called the base
+                     stolen Cuban land, and he ruled Cuba for almost half a century. Yet in all those years, he never
+                     once sent a soldier through its fence. So why did he never try to take it back?"
+[RESPOSTA ÓBVIA 0:24-0:38]  "The obvious answer is... That's partly right, but on its own, that answer leaves out
+                     most of the story."
+[3 LOOPS ABERTOS 0:38-1:21]  Três fatos estranhos, cada um em 2-3 frases, que só serão explicados depois
+                     (mísseis soviéticos em 1962, reféns americanos em 1958, tropas em Angola nos anos 70).
+                     Fecha com "The rest of the record makes it stranger still."
+[ENTRADA NA HISTÓRIA 1:21]  "To understand why..., we have to start on [lugar] in [mês e ano]." → cronologia.
+[ATO 1 ~1:21-3:33]   Origem: cena com data, número de pessoas, nomes. Termina numa frase curta de impacto
+                     ("The base could be reached.").
+[A VERSÃO POPULAR COM JUSTIÇA ~3:33-5:31]  "So why didn't he simply take it? The usual answer has real force,
+                     and it deserves a fair hearing first." Expõe a explicação popular no melhor formato dela.
+[VIRADA ~5:31]       "So yes, X... but that's only the beginning of the story. What made [it] truly unbearable
+                     was something else entirely."
+[ATOS 2-4 ~5:48-19:00]  Um episódio por ato, cada um aberto por cena datada ("a swamp on Cuba's southern coast in
+                     April of 1961"). Perguntas-ponte no meio: "What did Moscow make of it? The answer is startling."
+                     Um ato inteiro sobre o PERSONAGEM: "To understand why that mattered, you have to understand the man."
+[CONTRA-ARGUMENTO ~19:02]  "So here is the other explanation, and it deserves to be stated in its strongest form."
+                     Expõe → "But the evidence simply doesn't support it" → prova.
+[SÍNTESE ~25:55]     "Most people look at X and see Y. And part of that is true. But..." → os fatores reais
+                     (custo de atacar x ganho de esperar) → lição geral em 3-4 frases.
+[IMAGEM FINAL ~26:52] Volta a um detalhe concreto do vídeo (os cheques não descontados) + frase-título:
+                     "And that is the real reason Castro never tried to retake Guantanamo Bay from America."
+[CTA ~27:08, 15 s]   "If you'd never heard about [detalhe surpreendente], give this a like." + ponte para outro vídeo
+                     do canal ligado ao tema: "...That story is on your screen right now. I'll see you there."
 ```
-Regras: tom sério e neutro ("sets out the main positions as their own defenders would, and gives no verdict"), muita precisão (datas, nomes, números), cada afirmação com fonte real.
+**Números do roteiro:** ~180 palavras/min (ritmo de documentário ágil, não lento) → **~4.900 palavras para 27 min**. Frases de 8 a 20 palavras, 3ª pessoa, tom sério e neutro, sem piada. Sem CTA de inscrição no meio: o único CTA é o like no fim, amarrado a um fato, mais o vídeo seguinte na tela final.
+**Retenção:** gancho em 24 s; 3 loops abertos no primeiro minuto; uma pergunta-ponte a cada ato; música troca nas viradas de ato (18 marcações de [music] na legenda, ~1 a cada 1,5 min).
+Regras: tom neutro ("sets out the main positions as their own defenders would"), dar à versão popular e ao contra-argumento "a fair hearing" antes de desmontar, muita precisão (datas, nomes, números) e fontes reais na descrição.
 
-## Voz [A MEDIR]
-Provável narrador masculino grave, estilo documentário, ritmo calmo (~140-150 palavras/min → ~4.000 palavras para 28 min). Para nós: voz de TTS masculina grave e madura, **nunca** clone do narrador da referência; evitar as vozes padrão mais conhecidas.
+## Voz (ritmo medido; timbre [A MEDIR])
+Narrador único em 3ª pessoa, ~180 palavras/min (medido na legenda). Timbre ainda não ouvido (download bloqueado). Para nós: voz de TTS masculina grave e madura, **nunca** clone do narrador da referência; evitar as vozes padrão mais conhecidas.
 
 ## Edição em números [A MEDIR]
 | Item | Referência | Nosso alvo |
