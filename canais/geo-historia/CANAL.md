@@ -43,6 +43,9 @@ Provável narrador masculino grave, estilo documentário, ritmo calmo (~140-150 
 | Música / efeitos | [a medir] | orquestral/drone sombrio, troca por ato |
 
 ## Títulos e thumbs (medido)
+Análise completa, palavras-chave e temas livres/saturados: `referencia/titulos-e-palavras-chave.md`.
+- **Molde vencedor:** `The Real Reason [país/líder] Never [verbo] [lugar] — It Wasn't [explicação popular]`. Negação é obrigatória (sem ela o vídeo rende 0,7×); o sufixo "It Wasn't" rende 2,2×; o verbo "Became" (part of / a US state) rende 3,2×.
+- Evitar: Hitler/Japão "never invaded" (saturado) e "What Historians Get Wrong" (marca do Markets of the Past).
 - **Título:** `The Real Reason [país/líder] Never [ação] [lugar]` (33 de 37). Variação: `The True Origin of X: It Didn't Start [onde todos acham]`.
 - **Thumb (fórmula fixa):** mapa estilo atlas com o território em **vermelho** + setas; retrato P&B do líder sobre **círculo vermelho** à direita; 2 linhas de **3-5 palavras** em fonte pesada branca sobre faixas vermelho-escuras, com a resposta curta ou a provocação ("90 MILES AWAY", "STALIN STOPPED HERE"). O texto da thumb nunca repete o título.
 - **Descrição:** gancho de 2 frases → "Most people assume… but…" → parágrafo cronológico cheio de nomes e datas → custo humano → CTA + pergunta → **Sources** (8-10 fontes) → aviso de imagens (domínio público + ilustrações) → 8-9 hashtags.
