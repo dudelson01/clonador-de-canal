@@ -1,4 +1,4 @@
-# Canal de guerra em filmagem real (nome a definir) — clonado de: The War They Filmed
+# Cameras Under Fire — clonado de: The War They Filmed
 
 > Status 07/12/2026: DNA de tema, formato, título, thumb, descrição, estrutura do roteiro (pelos capítulos) e idiomas **medido**. Ritmo da fala e edição **[A MEDIR]**: o YouTube bloqueou legendas e download a partir da nuvem. Ver `referencia/raio-x.md`, `referencia/concorrentes.md` e `seo-titulos.md`.
 
@@ -55,7 +55,7 @@ Tudo em `seo-titulos.md`. Resumo:
 - **Descrição:** 1ª linha "Real [X] footage, filmed in [ano] by … combat cameramen. Only the narration is an AI voice." + playlist + capítulos + pedido do nome do familiar + fontes + créditos de filme/mapa/música.
 
 ## O que vamos fazer MELHOR que a referência (e que os clones não fazem)
-1. Identidade própria (nome, cor de destaque, selo) — nada de "They Filmed" no nome.
+1. Identidade própria: nome **Cameras Under Fire**, cor de destaque e selo próprios.
 2. Temas com filme raro que eles ainda não usaram (ver `seo-titulos.md`, seção 6).
 3. Mapas animados melhores e roteiro com a história do filme em todo vídeo.
 4. Origem de cada trecho registrada (arquivo e número do Arquivo Nacional) para contestar reivindicação de direitos autorais.
@@ -67,3 +67,4 @@ Tudo em `seo-titulos.md`. Resumo:
 
 ## Decisões deste canal
 (07/12/2026) Aluno escolheu clonar o The War They Filmed (46 dias, 10,5 mil inscritos, mediana de 625 mil por vídeo). Observou que a referência tem narração em vários idiomas.
+(07/12/2026) Nome do canal aprovado: **Cameras Under Fire** (livre no YouTube em 07/12/2026; conferir o @ ao criar). Outras opções avaliadas: Through Their Lens, The Front in Color, Rolling Under Fire.
