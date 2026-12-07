@@ -1,0 +1,40 @@
+{
+ "pasta": "/home/user/clonador-de-canal/canais/guerra-filmada/videos/01-kamikaze-1945",
+ "voz": "narracao.wav", "ini": 0.0, "fim": 64.3, "voz_fim": 59.8,
+ "html": "guerra.html", "legenda": true,
+ "cenas": [
+  {"src": "midia/111-adc-9832.mp4", "t": 180, "dur": 3.3, "zoom": 0.05, "efeito": "grao", "fonte": "Archival film · Japanese attack on USS Bunker Hill · 1945 · National Archives 111-ADC-9832"},
+  {"src": "midia/428-npc-12309.mp4", "t": 40, "dur": 3.4, "zoom": 0.05, "efeito": "grao", "fonte": "U.S. Navy film · Fire aboard USS Bunker Hill · 1945 · National Archives 428-NPC-12309"},
+  {"src": "midia/111-adc-9832.mp4", "t": 193, "dur": 1.9, "zoom": 0.04, "efeito": "grao", "fonte": "Archival film · 1945 · National Archives 111-ADC-9832"},
+  {"src": "midia/428-npc-12309.mp4", "t": 170, "dur": 2.9, "zoom": 0.05, "efeito": "grao", "fonte": "U.S. Navy film · Fire aboard USS Bunker Hill · 1945 · National Archives 428-NPC-12309"},
+  {"src": "midia/428-npc-7844.mp4", "t": 490, "dur": 2.1, "zoom": 0.04, "efeito": "grao", "fonte": "U.S. combat cameramen at work · 1945 · National Archives 428-NPC-7844"},
+  {"src": "midia/428-npc-12309.mp4", "t": 456, "dur": 3.6, "zoom": 0.05, "efeito": "grao", "fonte": "U.S. Navy film · Ships fight the fire on USS Bunker Hill · 1945 · National Archives 428-NPC-12309"},
+  {"src": "midia/NPC-11213.mov", "t": 61, "dur": 2.1, "zoom": 0.05, "fonte": "U.S. Navy color film · Carriers under suicide attack · 20 March 1945 · National Archives"},
+  {"src": "midia/NPC-11705.mov", "t": 26, "dur": 4.3, "zoom": 0.05, "fonte": "U.S. Navy color film · Carrier hit by a kamikaze · 1945 · National Archives"},
+  {"src": "midia/NPC-11213.mov", "t": 52, "dur": 3.8, "zoom": 0.05, "fonte": "U.S. Navy color film · 20 March 1945 · National Archives"},
+  {"src": "midia/111-adc-9832.mp4", "t": 50, "dur": 2.5, "zoom": 0.03, "efeito": "cinema", "fonte": "Archival film · 1945 · National Archives 111-ADC-9832"},
+  {"src": "midia/111-adc-9832.mp4", "t": 85, "dur": 2.5, "zoom": 0.03, "efeito": "cinema", "fonte": "Archival film · 1945 · National Archives 111-ADC-9832"},
+  {"src": "midia/NPC-11213.mov", "t": 72, "dur": 4.3, "zoom": 0.05, "fonte": "U.S. Navy color film · 20 March 1945 · National Archives"},
+  {"src": "midia/NPC-11688.mov", "t": 40, "dur": 1.5, "zoom": 0.04, "fonte": "U.S. Navy color film · Off Okinawa · 6 April 1945 · National Archives"},
+  {"src": "midia/NPC-11213.mov", "t": 215, "dur": 1.4, "zoom": 0.04, "fonte": "U.S. Navy color film · 20 March 1945 · National Archives"},
+  {"src": "midia/NPC-11705.mov", "t": 60, "dur": 1.7, "zoom": 0.05, "fonte": "U.S. Navy color film · Wreck of a kamikaze plane · 1945 · National Archives"},
+  {"src": "midia/428-npc-7844.mp4", "t": 560, "dur": 2.8, "zoom": 0.04, "efeito": "grao", "fonte": "U.S. combat cameraman loading his camera · 1945 · National Archives 428-NPC-7844"},
+  {"src": "midia/111-adc-9832.mp4", "t": 228, "dur": 2.3, "zoom": 0.03, "efeito": "cinema", "fonte": "Archival film · 1945 · National Archives 111-ADC-9832"},
+  {"src": "midia/NPC-11549.mov", "t": 70, "dur": 2.5, "zoom": 0.05, "fonte": "U.S. Navy color film · 23 April 1945 · National Archives"},
+  {"src": "midia/NPC-11705.mov", "t": 34, "dur": 2.4, "zoom": 0.05, "fonte": "U.S. Navy color film · Carrier hit by a kamikaze · 1945 · National Archives"},
+  {"src": "midia/428-npc-7844.mp4", "t": 585, "dur": 3.2, "zoom": 0.04, "efeito": "grao", "fonte": "1945 · National Archives 428-NPC-7844"},
+  {"src": "midia/NPC-11705.mov", "t": 82, "dur": 2.5, "zoom": 0.05, "fonte": "U.S. Navy color film · Wreck of a kamikaze plane · 1945 · National Archives"},
+  {"src": "midia/NPC-11213.mov", "t": 355, "dur": 2.8, "zoom": 0.03, "fonte": "U.S. Navy color film · 20 March 1945 · National Archives"},
+  {"src": "midia/NPC-11213.mov", "t": 12, "dur": 4.5, "zoom": 0.04, "efeito": "escurece"}
+ ],
+ "elementos": [
+  {"tipo": "data", "ini": 0.4, "fim": 6.5, "l1": "USS BUNKER HILL", "l2": "11 MAY 1945"},
+  {"tipo": "numero", "ini": 8.9, "fim": 11.5, "de": 0, "ate": 400, "topo": "NEARLY", "sufixo": "American sailors killed"},
+  {"tipo": "selo", "ini": 17.4, "fim": 23.4},
+  {"tipo": "frase", "ini": 20.6, "fim": 23.5, "texto": "Seven weeks of silence."},
+  {"tipo": "cartela", "ini": 59.9, "fim": 64.3, "titulo": "KAMIKAZE 1945", "faixa": "THE FILM THEY SHOT FROM THE DECKS", "fadeIn": 0.6, "fadeOut": 0.6}
+ ],
+ "musicas": [["build/som/solene_a.wav", 0.0]], "musica_db": -20,
+ "sfx": [["build/som/maquina.wav", 0.45, -14], ["build/som/maquina.wav", 0.62, -16], ["build/som/maquina.wav", 0.8, -15],
+         ["build/som/impacto.wav", 8.9, -10], ["build/som/impacto.wav", 17.3, -12], ["build/som/impacto.wav", 59.9, -6]]
+}
