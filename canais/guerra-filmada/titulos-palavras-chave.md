@@ -5,7 +5,27 @@ Como medi (duas bases, para uma conferir a outra):
 2. **Views ÷ inscritos** (169 vídeos de guerra de 15 min+ achados nas buscas de 2026, em canais com menos de 500 mil inscritos).
 Só entram palavras que aparecem em 4+ vídeos de 2+ canais (para não ser sorte de um vídeo só). Dados: `referencia/concorrentes/pool_titulos.json` e `busca_guerra_ratio.json`.
 
-## 1. Palavras campeãs
+
+## 0. De onde vieram as palavras (e a revisão)
+
+**Base 1 (414 vídeos de 13 canais):** Pure WW2 (100), Der Panzer (100), Mamayev Kurgan (94), See Yesterday (22), Night Hangar (16), Stations of War (16), InsideWorldWarTwo (13), WW2 Lost Chronicles (13), Burn History (13), The War They Filmed (9), Outtakes of War (8), Record Group 111 (7), Unseen War (3).
+**Base 2 (169 vídeos de 97 canais)** achados nas buscas de 2026; os que mais aparecem: InsideWorldWarTwo, The War They Filmed, Night Hangar, The World History Channel, WeDocus, History on Fleek, HistoryAtWar.
+
+**Revisão (07/12):** 294 dos 414 vídeos da base 1 são de 3 canais maiores e mais antigos (Pure WW2, Der Panzer, Mamayev Kurgan), que falam mais de Alemanha nazista. Refazendo **só com os 10 canais do nosso formato** (120 vídeos):
+| Palavra | Segura? | Outlier / multiplicador |
+|---|---|---|
+| Story of | ✅ | 100% / 7,8× (só 4 vídeos) |
+| What It Was Like | ✅ | 50% / 3,9× |
+| Actually | ✅ | 67% / 4,4× |
+| Rare | ✅ | 50% / 2,9× |
+| Warning | ⚠️ só 1 canal (Burn History, de execuções) — não usar |
+| Most Terrifying / Deadliest / The Most | ❌ | 7% / 0,9× (o sinal veio dos canais grandes e das buscas) |
+| Hours, Inside, Color, Real, ano | ➖ | normais (~1×) dentro dos canais do formato; funcionam como "padrão" do nicho, não como diferencial |
+| The Film/Footage They… | ✅ pelos números absolutos | dentro do próprio The War They Filmed todo vídeo é hit (1,5 mi, 753 mil), então o multiplicador interno não mostra; é o modelo com mais views absolutas do nicho |
+
+**Conclusão revisada:** a base do título continua `[Batalha] [Ano]: [promessa] | Real Color Footage` (é o que deu os milhões). As palavras que **somam** de verdade no nosso formato são **The Film They…, Story of, What It Was Like, Actually e Rare**. "Most Terrifying" e "Deadliest" ficam como segunda opção.
+
+## 1. Palavras campeãs (base completa, antes da revisão)
 
 | Palavra / expressão | % de outliers (base 1) | Multiplicador | Sinal na base 2 | Exemplo |
 |---|---|---|---|---|
