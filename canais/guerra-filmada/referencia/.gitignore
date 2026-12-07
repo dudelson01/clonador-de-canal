@@ -1,0 +1,4 @@
+thumbs/*.jpg
+!thumbs/grade.jpg
+videos/
+*.mp4
