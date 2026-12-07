@@ -1,0 +1,39 @@
+CRÉDITOS DE MÍDIA — Kamikaze 1945
+Todo o filme é domínio público: produção do governo dos EUA (U.S. Navy / Naval Photographic Center),
+guardado no Arquivo Nacional dos EUA (NARA) e disponível no Internet Archive.
+Use esta lista para contestar qualquer reivindicação de direitos (Content ID).
+
+- 111-adc-9832 | JAPANESE ATTACK ON USS BUNKER HILL | 1945 |  | NARA - | https://archive.org/details/111-adc-9832
+- 428-npc-12309 | FIRE FIGHTING AND BATTLE DAMAGE ABOARD USS BUNKER HILL | 06/12/45 |  | NARA - | https://archive.org/details/428-npc-12309
+- 428-npc-12323 | USS ENTERPRISE AFIRE AFTER Japanese SUICIDE ATTACK, DD"S & CL ALONGSIDE | 06/22/45 |  | NARA - | https://archive.org/details/428-npc-12323
+- 428-npc-5126 | MARINE COMBAT PHOTOGRAPHER ON GUAM GOES OUT WITH PATROL | 08/15/44 |  | NARA - | https://archive.org/details/428-npc-5126
+- 428-npc-7844 | SUPPLEMENTS TO "COMBAT CAMERAMAN" | 02/10/45 |  | NARA - | https://archive.org/details/428-npc-7844
+- 428-npc-8914 | Crash landings and fire fighting aboard USS Bunker Hill (CV-17) | 1945 |  | NARA - | https://archive.org/details/428-npc-8914
+- NPC-10726 | Troops Loading Aboard LST and APA Activities at Sea, Okinawa Campaign | 1945 | color | NARA - | https://archive.org/details/NPC-10726
+- NPC-11072 | WW2 Japanese Air Attack 1945  | 1945 | color | NARA - | https://archive.org/details/NPC-11072
+- NPC-11073 | USS Bunker Hill (CV-17) & Activities Aboard, 3/20/1945 | 1945-03-20 | color | NARA - | https://archive.org/details/NPC-11073
+- NPC-11162 | Japanese Kamikazee Attack On Nevada (BB-36), 03/1945 | 1945-03 | color | NARA - | https://archive.org/details/NPC-11162
+- NPC-11164 | Burial Of Kamikaze Pilot; Okinawa Bombardment, 04/06/1945 | 1945-04-06 | color | NARA - | https://archive.org/details/NPC-11164
+- NPC-11212 | Activity Aboard The USS Essex - USS Bunker Hill (CV-17) Under Attack, 03/21/1945 | 1945-03-21 | color | NARA - | https://archive.org/details/NPC-11212
+- NPC-11213 | Japanese Kamikaze Attack On Aircraft Carriers (CV), 03/20/1945 | 1945-03-20 | color | NARA - | https://archive.org/details/NPC-11213
+- NPC-11306 | Marine, Naval, Civilian Activities On Okinawa, 04/03/1945 | 1945-04-03 | color | NARA - | https://archive.org/details/NPC-11306
+- NPC-11549 | Japanese Suicide Attack On Task Force, USS Enterprise (CV-6),  04/23/1945 | 1945-04-23 | color | NARA - | https://archive.org/details/NPC-11549
+- NPC-11622 | Japanese Plane Shot Down, Invasion Of Okinawa, 04/04/1945 | 1945-04-04 | color | NARA - | https://archive.org/details/NPC-11622
+- NPC-11683 | Task Force Under Attack, 04/1945 | 1945-04 | color | NARA - | https://archive.org/details/NPC-11683
+- NPC-11686 | USS Wisconsin (BB-64) Under Attack WW2, 05/01/45 | 1945-05-01 | color | NARA - | https://archive.org/details/NPC-11686
+- NPC-11688 | Air Attack On Task Force, 04/06/1945 | 1945-04-06 | color | NARA - | https://archive.org/details/NPC-11688
+- NPC-11705 | CV Hit By Kamikaze; F6F Aboard USS Enterprise (CV-6) 1945 | 1945 | color | NARA - | https://archive.org/details/NPC-11705
+- NPC-11742 | USS Hornet (CV-17) Flight Deck Activities & Japanese Attack, 1945 | 1945 | color | NARA - | https://archive.org/details/NPC-11742
+- NPC-11755 | Task Group Under Attack Off Okinawa, 04/16/1945 | 1945 | color | NARA - | https://archive.org/details/NPC-11755
+- NPC-15911 | GSAP: U.S. Navy Combat Bulletin #61, "Naval Operations Off Okinawa" | 1945 | black & white | NARA - | https://archive.org/details/NPC-15911
+- NPC-6305 | Air Action In The Pacific: VF-15 USS Essex (CV-9)  Nov. 25, 1944 Men Arm Planes, Fight Fire On Deck Of CV; Damaged Planes And Wounded Men | 1944-11-25 | black & white | NARA - | https://archive.org/details/NPC-6305
+- NPC-6973 | Japanese Suicide Planes Attacks On BBs And CVLs, 01/06/1945 | 1945-01-06 | color | NARA - | https://archive.org/details/NPC-6973
+- NPC-6981 | USS Ticonderoga (CV-14) Japanese Suicide Planes & Damage, 1945 & Maui Maneuvers | 1945 | color | NARA - | https://archive.org/details/NPC-6981
+- NPC-6982 | Japanese Suicide Planes & Damage To USS Ticondoroga (CV-14), 01/29/1945 GRAPHIC | 1945-01-29 | color | NARA - | https://archive.org/details/NPC-6982
+- NPC-7606 | Japanese Baka Suicide Bomb, Okinawa, 4/17/1945 | 1945-04-17 | black & white | NARA - | https://archive.org/details/NPC-7606
+- NPC-7705 | Damage On DD Caused By Japanese Suicide Plane 4/16/1945 | 1945-04-16 | black & white | NARA - | https://archive.org/details/NPC-7705
+- NPC-8890 | WW2 Aerial Views Over Okinawa, USS Bunker Hill (CV-17), 02/25/1945 | 1945-02-25 | color | NARA - | https://archive.org/details/NPC-8890
+- NPC11559 | Japanese Suicide Planes Shot Down 04/07/1945 | 1945-04-07 | color | NARA - | https://archive.org/details/NPC11559
+
+Música: original, sintetizada pelo canal (ferramentas/musica.py). Efeitos sonoros: originais (ferramentas/sfx.py).
+Narração: voz sintética (ai33/ElevenLabs, voz de catálogo 'Bill'), sem clonagem de pessoa real.
