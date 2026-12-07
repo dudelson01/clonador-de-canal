@@ -70,3 +70,4 @@ Tudo em `seo-titulos.md`. Resumo:
 (07/12/2026) Nome do canal aprovado: **Cameras Under Fire** (livre no YouTube em 07/12/2026; conferir o @ ao criar). Outras opções avaliadas: Through Their Lens, The Front in Color, Rolling Under Fire.
 (07/12/2026) Identidade visual aprovada: **logo A** (diafragma de lente + mira, âmbar #E8A33D e creme #EFE6D2 sobre carvão #121212) como foto do perfil; banner e marca-d'água no mesmo estilo. Arquivos e textos em `marca/` (ver `marca/sobre.md`).
 (07/12/2026) Vídeo 01 aprovado: **Kamikaze 1945: The Film They Shot From the Decks | Real Color Footage** (modelo A, palavra-chave "The Film They Shot" do Pearl Harbor, em tema que o nicho ainda não fez em cores). Aluno perguntou se não seria melhor repetir Pearl Harbor; optou por tema novo com a mesma palavra-chave.
+(07/12/2026) Roteiro v1 do vídeo 01 aprovado como está (~25 min, 3.372 palavras).
