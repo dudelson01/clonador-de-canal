@@ -4,6 +4,7 @@ Base: 9 vídeos do The War They Filmed + 13 canais do mesmo nicho (ver `referenc
 "Comprovado" = funcionou na referência **ou** em canal pequeno (o que prova que é o título, não o tamanho do canal).
 
 Ranking das palavras que mais geraram outliers e 20 títulos montados com elas: `titulos-palavras-chave.md`.
+Links dos vídeos de onde saiu cada palavra: `referencia/links-palavras-chave.md`.
 
 ## 1. Os 5 modelos de título que funcionam
 
