@@ -40,8 +40,10 @@ html,body{margin:0;width:1920px;height:1080px;background:transparent;overflow:hi
 .cartela h1{margin:0;font:900 190px/0.9 'Big Shoulders Stencil Display';color:var(--cre);letter-spacing:4px}
 .cartela .faixa{margin-top:22px;background:var(--amb);color:var(--car);font:700 50px/1 Oswald;letter-spacing:9px;padding:16px 34px 14px}
 .cartela .canal{margin-top:30px;font:400 30px/1 'Special Elite';color:rgba(239,230,210,.8);letter-spacing:3px}
+.mapa{inset:0;overflow:hidden;background:#141617}
+.mapa svg{position:absolute;inset:0;width:1920px;height:1080px}
 /* capítulo */
-.capitulo{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.capitulo{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,rgba(10,10,10,.55),rgba(10,10,10,.85))}
 .capitulo .k{font:500 30px/1 Oswald;letter-spacing:10px;color:var(--amb)}
 .capitulo h2{margin:18px 0 0;font:400 84px/1.1 'Special Elite';color:var(--cre);text-shadow:0 3px 14px #000}
 </style></head><body><div id="palco"><div id="leg"></div></div>
@@ -63,7 +65,7 @@ function render(t){
   const leg=document.getElementById('leg'); const g=(SPEC.legenda||[]).find(g=>t>=g.ini&&t<g.fim);
   leg.textContent=g?g.texto:'';
   SPEC.elementos.forEach((e,i)=>{
-    const d=nodes[i]; const vis=t>=e.ini&&t<e.fim; d.style.display=vis?(['cartela','capitulo','fonte'].includes(e.tipo)?'flex':'block'):'none'; if(!vis)return;
+    const d=nodes[i]; const vis=t>=e.ini&&t<e.fim; d.style.display=vis?(['cartela','capitulo','fonte','nome'].includes(e.tipo)?'flex':'block'):'none'; if(!vis)return;
     const k=t-e.ini; d.style.opacity=fade(t,e,e.fadeIn??.35,e.fadeOut??.35);
     if(e.tipo==='data'){
       const cps=e.cps||16; const a=e.l1||'', b=e.l2||''; const n=Math.floor(k*cps);
@@ -86,10 +88,19 @@ function render(t){
     } else if(e.tipo==='cartela'){
       if(!d.dataset.ok){d.innerHTML=`${SIMBOLO}<h1>${e.titulo}</h1><div class="faixa">${e.faixa}</div><div class="canal">${e.canal||'CAMERAS UNDER FIRE'}</div>`;d.dataset.ok=1}
       d.firstElementChild.style.transform=`rotate(${(k*6).toFixed(2)}deg)`;
+    } else if(e.tipo==='mapa'){
+      if(!d.dataset.ok){d.innerHTML=e.svg;d.dataset.ok=1;
+        d._cam=d.querySelector('.cam'); d._t=[...d.querySelectorAll('[data-t]')]; d._rotas=[...d.querySelectorAll('.rota')]; d._pulsos=[...d.querySelectorAll('.pulso')];}
+      const dur=e.fim-e.ini, z=(e.z0??1)+((e.z1??1.08)-(e.z0??1))*(k/dur), [fx,fy]=e.foco||[960,540];
+      d._cam.setAttribute('transform',`translate(${fx} ${fy}) scale(${z.toFixed(4)}) translate(${-fx} ${-fy})`);
+      d._t.forEach(n=>{if(n.classList.contains('rota'))return; n.style.opacity=ease((k-(+n.dataset.t))/0.45)});
+      d._rotas.forEach(n=>{const L=+n.dataset.len; n.style.strokeDashoffset=(L*(1-ease((k-(+n.dataset.t))/(+n.dataset.d)))).toFixed(1)});
+      d._pulsos.forEach(n=>{const f=(k*0.8)%1; n.setAttribute('r',(13+40*f).toFixed(1)); n.style.opacity=(1-f).toFixed(2)});
     } else if(e.tipo==='capitulo'){
       if(!d.dataset.ok){d.innerHTML=`<div class="k">${e.k||''}</div><h2>${e.titulo}</h2>`;d.dataset.ok=1}
     }
   });
 }
-window.setup=setup; window.render=render;
+function vazio(t){return !(SPEC.legenda||[]).some(g=>t>=g.ini&&t<g.fim) && !SPEC.elementos.some(e=>t>=e.ini&&t<e.fim)}
+window.setup=setup; window.render=render; window.vazio=vazio;
 </script></body></html>

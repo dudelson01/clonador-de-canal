@@ -32,10 +32,18 @@ const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate
   '-c:v', 'qtrle', '-pix_fmt', 'argb', saida], { stdio: ['pipe', 'inherit', 'inherit'] });
 
 const n = Math.round((fim - ini) * fps);
+let vazioPng = null;
 for (let i = 0; i < n; i++) {
   const t = ini + i / fps;
-  await page.evaluate(t => window.render(t), t);
-  const png = await page.screenshot({ omitBackground: true, type: 'png' });
+  // quadro sem nenhuma arte: reaproveita um PNG transparente (bem mais rápido)
+  const nada = await page.evaluate(t => (window.vazio ? window.vazio(t) : false), t);
+  let png;
+  if (nada && vazioPng) png = vazioPng;
+  else {
+    await page.evaluate(t => window.render(t), t);
+    png = await page.screenshot({ omitBackground: true, type: 'png' });
+    if (nada) vazioPng = png;
+  }
   if (!ff.stdin.write(png)) await new Promise(r => ff.stdin.once('drain', r));
   if (i % 150 === 0) process.stdout.write(`quadro ${i}/${n}\n`);
 }

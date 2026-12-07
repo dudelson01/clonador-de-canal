@@ -1,0 +1,4 @@
+{"bbox":[123.2,9.6,127.6,12.9],"titulo":"OFF SAMAR — 25 OCTOBER 1944",
+ "rotulos":[{"texto":"SAMAR","lon":125.0,"lat":11.9,"t":0.5,"estilo":"ilha"},{"texto":"LEYTE","lon":124.75,"lat":10.85,"t":0.6,"estilo":"ilha"},
+  {"texto":"PHILIPPINE SEA","lon":126.7,"lat":12.55,"t":0.8,"estilo":"mar"},{"texto":"LEYTE GULF","lon":125.55,"lat":10.45,"t":0.9,"estilo":"mar"}],
+ "pontos":[{"texto":"USS ST. LO","sub":"first major warship sunk by a kamikaze","lon":126.08,"lat":11.17,"t":2.0,"tipo":"alvo","lado":"d"}]}

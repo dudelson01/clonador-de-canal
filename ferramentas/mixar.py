@@ -19,16 +19,20 @@ def db(x): return 10 ** (x / 20)
 
 
 def envelope_voz(v, janela=0.05):
-    m = np.abs(v).mean(1); n = int(janela * SR)
+    """Envelope suave da voz (calculado a 1 kHz e interpolado: rápido mesmo em vídeos longos)."""
+    m = np.abs(v).mean(1); passo = SR // 1000
+    m = m[: len(m) // passo * passo].reshape(-1, passo).mean(1)  # 1 kHz
+    n = int(janela * 1000)
     k = np.convolve(m, np.ones(n) / n, mode="same")
     ativo = (k > 0.01).astype(np.float32)
     # suaviza (ataque ~120 ms, soltura ~450 ms) para não "ir e voltar"
     out = np.zeros_like(ativo); z = 0.0
-    a_at, a_rel = np.exp(-1 / (0.12 * SR)), np.exp(-1 / (0.45 * SR))
+    a_at, a_rel = np.exp(-1 / (0.12 * 1000)), np.exp(-1 / (0.45 * 1000))
     for i, x in enumerate(ativo):
         a = a_at if x > z else a_rel
         z = a * z + (1 - a) * x; out[i] = z
-    return out
+    env = np.interp(np.arange(len(v)) / passo, np.arange(len(out)), out).astype(np.float32)
+    return env
 
 
 def mixar(voz, saida, ini, fim, musicas=(), sfx=(), musica_db=-17, ducking_db=-7, sfx_bus_db=-8):

@@ -72,3 +72,4 @@ Tudo em `seo-titulos.md`. Resumo:
 (07/12/2026) Vídeo 01 aprovado: **Kamikaze 1945: The Film They Shot From the Decks | Real Color Footage** (modelo A, palavra-chave "The Film They Shot" do Pearl Harbor, em tema que o nicho ainda não fez em cores). Aluno perguntou se não seria melhor repetir Pearl Harbor; optou por tema novo com a mesma palavra-chave.
 (07/12/2026) Roteiro v1 do vídeo 01 aprovado como está (~25 min, 3.372 palavras).
 (07/12/2026) Voz do canal: **Bill** (ai33/ElevenLabs, voice_id pqHfZKP75CvOlQylNhV4, americano mais velho e calmo), velocidade 0.9. Amostras em videos/01-kamikaze-1945/vozes/.
+- 2026-12-07 — Amostra da abertura do vídeo 01 aprovada ("aprovado"): filme real com etiqueta de fonte no rodapé, legenda Oswald, selo REAL COLOR, número grande, data datilografada, música solene, cartela de título. Editar o vídeo inteiro neste estilo.
