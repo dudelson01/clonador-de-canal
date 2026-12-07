@@ -1,0 +1,12 @@
+# áudio/vídeo pesado e intermediários (regeneráveis)
+*.wav
+*.mp4
+*/midia/
+*/build/*
+!*/build/tts/
+*/build/tts/*
+!*/build/tts/*.mp3
+!*/build/tts/*.srt
+!*/build/blocos.json
+!*/build/transcricao.json
+*/narracao_previa.mp3

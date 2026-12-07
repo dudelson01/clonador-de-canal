@@ -71,3 +71,4 @@ Tudo em `seo-titulos.md`. Resumo:
 (07/12/2026) Identidade visual aprovada: **logo A** (diafragma de lente + mira, âmbar #E8A33D e creme #EFE6D2 sobre carvão #121212) como foto do perfil; banner e marca-d'água no mesmo estilo. Arquivos e textos em `marca/` (ver `marca/sobre.md`).
 (07/12/2026) Vídeo 01 aprovado: **Kamikaze 1945: The Film They Shot From the Decks | Real Color Footage** (modelo A, palavra-chave "The Film They Shot" do Pearl Harbor, em tema que o nicho ainda não fez em cores). Aluno perguntou se não seria melhor repetir Pearl Harbor; optou por tema novo com a mesma palavra-chave.
 (07/12/2026) Roteiro v1 do vídeo 01 aprovado como está (~25 min, 3.372 palavras).
+(07/12/2026) Voz do canal: **Bill** (ai33/ElevenLabs, voice_id pqHfZKP75CvOlQylNhV4, americano mais velho e calmo), velocidade 0.9. Amostras em videos/01-kamikaze-1945/vozes/.

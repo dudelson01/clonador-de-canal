@@ -18,7 +18,7 @@ PAUSA_ENTRE_BLOCOS = 0.45  # segundos
 
 def blocos_do_roteiro(md):
     md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
-    partes = re.split(r"^## \[(.+?)\].*$", md, flags=re.M)
+    partes = re.split(r"^#{2,3} \[(.+?)\].*$", md, flags=re.M)  # "## [" e "### [" viram blocos
     blocos = []
     for i in range(1, len(partes), 2):
         nome, corpo = partes[i], partes[i + 1]
@@ -26,7 +26,10 @@ def blocos_do_roteiro(md):
         for l in corpo.splitlines():
             l = re.sub(r"\*\*\[[^\]]*\]\*\*", "", l)   # **[CENA: ...]**
             l = l.replace("**", "").strip()
-            if not l or l == "---" or l.startswith("#"):
+            if not l or l == "---" or l.startswith(("#", ">", "[")):  # título, nota do topo, [TELA]/[PAUSA]/[MAPA]
+                continue
+            l = re.sub(r"\[[^\]]*\]", "", l).strip()  # nota de edição no meio da linha
+            if not l:
                 continue
             l = l.replace("&", "e").replace("…", "...")
             linhas.append(l)
