@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Thumb do vídeo 01 (1280x720). Quadro real: NPC-11213 (Marinha dos EUA, 1945, domínio público) em 1:05.5.
+     Só ajuste de cor/contraste no quadro; nada inventado na imagem. Gerar: node thumb/gerar.mjs -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@900&family=Oswald:wght@500;700&family=Special+Elite&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#121212}
+  .foto{position:absolute;left:250px;top:0;width:1280px;height:720px;
+        background:url(quadro.png) center/cover;
+        filter:contrast(1.35) saturate(1.45) brightness(1.02) sepia(.18)}
+  .sombra{position:absolute;inset:0;background:
+     linear-gradient(90deg,#121212 0,#121212 250px,rgba(18,18,18,.9) 320px,rgba(18,18,18,.4) 520px,rgba(18,18,18,0) 640px),
+     radial-gradient(ellipse at 70% 45%,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 100%)}
+  .titulo{position:absolute;left:44px;top:150px;font:900 150px/0.86 'Big Shoulders Stencil Display';
+          color:#E8A33D;letter-spacing:2px;text-shadow:0 6px 0 #000,0 0 40px rgba(0,0,0,.8)}
+  .ano{position:absolute;left:50px;top:300px;font:700 124px/1 Oswald;color:#EFE6D2;letter-spacing:6px;
+       text-shadow:0 5px 0 #000,0 0 30px rgba(0,0,0,.8)}
+  .sub{position:absolute;left:54px;top:452px;font:500 38px/1.12 Oswald;color:#EFE6D2;letter-spacing:5px;
+       text-shadow:0 3px 0 #000}
+  .selo{position:absolute;right:38px;top:34px;padding:10px 22px 8px;border:5px solid #E8A33D;color:#E8A33D;
+        font:400 34px/1 'Special Elite';letter-spacing:3px;transform:rotate(-4deg);background:rgba(18,18,18,.55)}
+  .barra{position:absolute;left:0;bottom:0;width:100%;height:10px;background:#E8A33D}
+</style></head><body>
+<div class="foto"></div><div class="sombra"></div>
+<div class="titulo">KAMIKAZE</div>
+<div class="ano">1945</div>
+<div class="sub">THE FILM THEY<br>SHOT FROM THE DECKS</div>
+<div class="selo">REAL COLOR · 1945 FILM</div>
+<div class="barra"></div>
+</body></html>

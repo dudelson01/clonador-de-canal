@@ -437,11 +437,9 @@ BLOCOS.append(bloco(13, "o-filme", [
 ], pre=P, musica=("solene", {"bpm": 62, "seed": 17, "tom": 1})))
 
 # ---------------------------------------------------------------- 14 TRECHO ORIGINAL (filme colorido quase sem narração)
-c0, c1 = INI[14], CUT[14]; POS = 100.0
-_orig = ["NPC-11213@52", "NPC-11213@63", "NPC-11213@166", "NPC-11213@246", "NPC-11705@28", "NPC-11705@162",
-         "NPC-11549@68", "NPC-11549@146", "NPC-11688@322", "NPC-11688@44", "NPC-11755@186", "NPC-11755@233",
-         "NPC-11622@36", "NPC-11622@251", "NPC11559@16", "NPC11559@52", "NPC-6982@40", "NPC-6982@76",
-         "NPC-11742@164", "NPC-11162@8", "NPC-11073@164", "NPC-11073@176"]
+c0, c1 = INI[14], CUT[14]; POS = 40.0
+_orig = ["NPC-11213@52", "NPC-11213@64", "NPC-11622@36", "NPC-11549@68", "NPC-11213@166", "NPC-11688@322",
+         "NPC-11755@186", "NPC11559@16", "NPC-6982@40", "NPC-11073@176"]  # 40 s (aprovado em 08/12; era 1:40)
 _passo = (c1 - c0 + 1.0 + POS) / len(_orig)
 BLOCOS.append(bloco(14, "trecho-original",
     [C(c0 - 1.0 + i * _passo, r, zoom=0.03) for i, r in enumerate(_orig)],
